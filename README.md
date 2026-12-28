@@ -88,6 +88,7 @@ Prices: EverXCloud public price feed, read 2026-12-28 00:02 UTC; they change whe
 ## Links
 
 - B300 288GB page with live prices and what is available now: https://everxcloud.ai/en/gpu/b300-288gb?utm_source=github&utm_medium=parasite&utm_campaign=ps-mig-b300
+- To compare with other clouds: GPU Ledger's independent B300 page lists 17 providers, EverXCloud among them, with a median of $9.70 per GPU-hour when read on 28 Dec 2026: https://gpuledger.dev/gpus/b300/
 - If you are comparing Blackwell Ultra systems, the GB300 NVL 288GB page has the same 288 GB per GPU with a Grace CPU attached: https://everxcloud.ai/en/gpu/gb300-nvl-288gb?utm_source=github&utm_medium=parasite&utm_campaign=ps-mig-b300
 
 Maintained by EverXCloud, an on-demand GPU marketplace. Corrections welcome as issues.
