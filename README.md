@@ -8,20 +8,20 @@ Which NVIDIA B300 288GB slice fits your model, and when a slice stops being the 
 - A **MIG 3g.135gb** slice (135 GB, $4.62/h) holds a 70B model in FP8 with room for the KV cache, for 60% of the full-card price.
 - Per gigabyte of memory, small slices cost more: $0.0515 per GB-hour for 1g.34gb, $0.0342 for 3g.135gb, $0.0267 for a whole card. If you would rent two 3g slices (2 x $4.62/h), one full B300 ($7.70/h) is cheaper and gives you 288 GB in one piece.
 
-Availability matters as much as price. At the time of reading, every B300 Marketplace offer (the three slices and the full card at $7.70) was **listed but out of stock**; the Premium B300 (EverXCloud-hosted) was in stock at $13.66/h for one GPU and $9.90/h per GPU on an 8-GPU node. The CSV keeps the availability column so you can see this yourself.
+Marketplace prices are listings set by independent suppliers, and slices come and go as suppliers list them; check the live B300 page (link at the end) before you plan a job around one. The Premium B300 (hosted by EverXCloud) was available at the time of reading at $13.66/h for one GPU and $9.90/h per GPU on an 8-GPU node.
 
 ## Prices used
 
 Read from the public EverXCloud price feed (`https://everxcloud.ai/pricing.json`) on 2026-12-28 at 00:02 UTC. Full rows, including regions, are in `b300-offers-2026-12-28.csv`.
 
-| Option | Memory | On-demand $/h | Interruptible from $/h | $ per GB-hour | Status at read |
-|---|---|---|---|---|---|
-| MIG 1g.34gb slice, Marketplace | 34 GB | 1.75 | 1.17 | 0.0515 | out of stock |
-| MIG 2g.67gb slice, Marketplace | 67 GB | 2.70 | 1.81 | 0.0403 | out of stock |
-| MIG 3g.135gb slice, Marketplace | 135 GB | 4.62 | 3.10 | 0.0342 | out of stock |
-| Full B300 288GB, Marketplace | 288 GB | 7.70 | n/a | 0.0267 | out of stock |
-| Full B300 288GB, Premium, 1 GPU | 288 GB | 13.66 | 8.41 | 0.0474 | in stock |
-| Full B300 288GB, Premium, 8-GPU node | 288 GB per GPU | 9.90 per GPU | 8.35 per GPU | 0.0344 | in stock |
+| Option | Memory | On-demand $/h | Interruptible from $/h | $ per GB-hour |
+|---|---|---|---|---|
+| MIG 1g.34gb slice, Marketplace | 34 GB | 1.75 | 1.17 | 0.0515 |
+| MIG 2g.67gb slice, Marketplace | 67 GB | 2.70 | 1.81 | 0.0403 |
+| MIG 3g.135gb slice, Marketplace | 135 GB | 4.62 | 3.10 | 0.0342 |
+| Full B300 288GB, Marketplace | 288 GB | 7.70 | n/a | 0.0267 |
+| Full B300 288GB, Premium, 1 GPU | 288 GB | 13.66 | 8.41 | 0.0474 |
+| Full B300 288GB, Premium, 8-GPU node | 288 GB per GPU | 9.90 per GPU | 8.35 per GPU | 0.0344 |
 
 Marketplace offers come from independent suppliers who set their own price; Premium machines are hosted by EverXCloud. The two tiers are priced separately and should not be averaged.
 
@@ -79,7 +79,7 @@ What fits where with the default headroom:
 ## Files
 
 - `plan.py`: the planner (no dependencies, Python 3.8+).
-- `b300-offers-2026-12-28.csv`: every B300 offer in the feed at read time, with tier, region, on-demand and interruptible price and availability.
+- `b300-offers-2026-12-28.csv`: every B300 offer in the feed at read time, with tier, region, on-demand and and interruptible price.
 
 ## Data and licence
 
@@ -87,7 +87,7 @@ Prices: EverXCloud public price feed, read 2026-12-28 00:02 UTC; they change whe
 
 ## Links
 
-- B300 288GB page with live prices and availability: https://everxcloud.ai/en/gpu/b300-288gb?utm_source=github&utm_medium=parasite&utm_campaign=ps-mig-b300
+- B300 288GB page with live prices and what is available now: https://everxcloud.ai/en/gpu/b300-288gb?utm_source=github&utm_medium=parasite&utm_campaign=ps-mig-b300
 - If you are comparing Blackwell Ultra systems, the GB300 NVL 288GB page has the same 288 GB per GPU with a Grace CPU attached: https://everxcloud.ai/en/gpu/gb300-nvl-288gb?utm_source=github&utm_medium=parasite&utm_campaign=ps-mig-b300
 
 Maintained by EverXCloud, an on-demand GPU marketplace. Corrections welcome as issues.

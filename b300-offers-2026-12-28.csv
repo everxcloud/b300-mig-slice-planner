@@ -1,18 +1,18 @@
-offer_id,tier,rental_type,region,usd_per_hour,interruptible_from_usd_per_hour,availability_at_read
-b300-288gb-marketplace-de,marketplace,"Container, dedicated GPU",de,7.7,,out_of_stock
-b300-288gb-marketplace-us,marketplace,"Container, dedicated GPU",us,7.7,,out_of_stock
-b300-288gb-marketplace-uw,marketplace,"Container, dedicated GPU",uw,7.7,,out_of_stock
-b300-288gb-mig-1g-34gb-marketplace-us,marketplace,"Container, MIG instance",us,1.75,1.17,out_of_stock
-b300-288gb-mig-2g-67gb-marketplace-us,marketplace,"Container, MIG instance",us,2.7,1.81,out_of_stock
-b300-288gb-mig-3g-135gb-marketplace-us,marketplace,"Container, MIG instance",us,4.62,3.1,out_of_stock
-b300-288gb-premium,premium,"Container, dedicated GPU",de,13.66,8.41,in_stock
-b300-288gb-premium-uw-1x,premium,"Container, dedicated GPU",uw,20.18,,in_stock
-b300-288gb-premium-de-2x,premium,"Container, dedicated GPU",de,20.09,8.38,in_stock
-b300-288gb-premium-uw-2x,premium,"Container, dedicated GPU",uw,20.09,,in_stock
-b300-288gb-premium-uw-4x,premium,"Container, dedicated GPU",uw,20.05,,in_stock
-b300-288gb-premium-de-8x,premium,"Container, dedicated GPU",de,9.9,8.35,in_stock
-b300-288gb-premium-uc-8x,premium,"Container, dedicated GPU",uc,12.55,,in_stock
-b300-288gb-premium-spot,premium,"Container, dedicated GPU",de,8.41,,in_stock
-b300-288gb-premium-de-2x-spot,premium,"Container, dedicated GPU",de,8.38,,in_stock
-b300-288gb-premium-de-8x-spot,premium,"Container, dedicated GPU",de,8.35,,in_stock
-b300-288gb-premium-uw-8x-spot,premium,"Container, dedicated GPU",uw,8.35,,in_stock
+offer_id,tier,rental_type,region,usd_per_hour,interruptible_from_usd_per_hour
+b300-288gb-marketplace-de,marketplace,"Container, dedicated GPU",de,7.7,
+b300-288gb-marketplace-us,marketplace,"Container, dedicated GPU",us,7.7,
+b300-288gb-marketplace-uw,marketplace,"Container, dedicated GPU",uw,7.7,
+b300-288gb-mig-1g-34gb-marketplace-us,marketplace,"Container, MIG instance",us,1.75,1.17
+b300-288gb-mig-2g-67gb-marketplace-us,marketplace,"Container, MIG instance",us,2.7,1.81
+b300-288gb-mig-3g-135gb-marketplace-us,marketplace,"Container, MIG instance",us,4.62,3.1
+b300-288gb-premium,premium,"Container, dedicated GPU",de,13.66,8.41
+b300-288gb-premium-uw-1x,premium,"Container, dedicated GPU",uw,20.18,
+b300-288gb-premium-de-2x,premium,"Container, dedicated GPU",de,20.09,8.38
+b300-288gb-premium-uw-2x,premium,"Container, dedicated GPU",uw,20.09,
+b300-288gb-premium-uw-4x,premium,"Container, dedicated GPU",uw,20.05,
+b300-288gb-premium-de-8x,premium,"Container, dedicated GPU",de,9.9,8.35
+b300-288gb-premium-uc-8x,premium,"Container, dedicated GPU",uc,12.55,
+b300-288gb-premium-spot,premium,"Container, dedicated GPU",de,8.41,
+b300-288gb-premium-de-2x-spot,premium,"Container, dedicated GPU",de,8.38,
+b300-288gb-premium-de-8x-spot,premium,"Container, dedicated GPU",de,8.35,
+b300-288gb-premium-uw-8x-spot,premium,"Container, dedicated GPU",uw,8.35,
